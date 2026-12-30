@@ -36,6 +36,7 @@ A curated, benchmark-focused directory of the **best free browser-based image co
 - **Privacy-focused alternative**: [MeldImage](https://meldimage.com/) & [PhotoMerge](https://photomerge.app/image-tools/) — browser-based merging without account creation.
 - **Full layer-based editing (PSD/masks)**: [Photopea](https://www.photopea.com/) — browser-local advanced editor for pixel-level masking and retouching.
 - **Image compression after combining**: [Squoosh](https://squoosh.app/) — open-source Google Chrome Labs WebAssembly encoder for WebP/AVIF/JPEG optimization.
+- **Two-photo casting board**: [LobbyClip Photo Layout](https://www.lobbyclip.com/) — free browser-local PNG composition without an account; the export includes a branded frame and captions. Separate AI video generation is paid and uses server uploads.
 
 ### 3. Best Cloud Design Platforms (When You Need Stickers & Templates)
 - **[Canva](https://www.canva.com/photo-collages/)** — best when building marketing posters, brand decks, or decorated social templates (requires login and cloud uploads).
